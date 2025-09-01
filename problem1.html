@@ -1,0 +1,53 @@
+
+<html>
+<head>
+  <title>Calculator</title>
+</head>
+<body>
+  <script>
+    class Calculator {
+      constructor(a, b, operation) {
+        this.a = a;
+        this.b = b;
+        this.operation = operation;
+      }
+
+      calculate() {
+        switch (this.operation ) {
+          case "add":
+          case "+":
+            return this.a + this.b;
+
+          case "sub":
+          case "-":
+            return this.a - this.b;
+
+          case "mul":
+          case "*":
+            return this.a * this.b;
+
+          case "div":
+          case "/":
+             if (this.b !== 0) {                                         
+              return this.a / this.b;
+            } else {
+              return "Division by zero!";
+            }
+
+          default:
+            return "Invalid operation!";
+        }
+      }
+    }
+
+    // Taking user input
+    let a = parseFloat(prompt("Enter first number:"));
+    let b = parseFloat(prompt("Enter second number:"));
+    let op = prompt("Enter operation (+, -, *, /):");
+
+    const calc = new Calculator(a, b, op);
+    const result = calc.calculate();
+    alert("Result: " + result);
+  </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+
+<html>
+<head>
+  <title>Odd Number Series</title>
+</head>
+<body>
+  <script>
+    
+    function generateOddSeries(n) {
+      let result = [];
+      for (let i = 1; i <= n; i += 2) {
+        result.push(i);
+      }
+      return result.join(", ");
+    }
+
+    let n = prompt("Enter a positive number:");
+
+    if (n > 0) {
+      alert("Output: " + generateOddSeries(n));
+    } else {
+      alert("Enter a valid  number!");
+    }
+  </script>
+</body>
+</html>
+
